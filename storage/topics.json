@@ -1,0 +1,66 @@
+{
+    "PHP Backend": {
+        "Beginner": [
+            "Introduction to PHP Syntax",
+            "Variables and Data Types",
+            "Control Structures (if, else, switch)",
+            "Loops (for, while, foreach)",
+            "Functions and Scope",
+            "Arrays and Array Functions",
+            "Forms and GET/POST",
+            "Basic File Handling"
+        ],
+        "Intermediate": [
+            "Object-Oriented PHP (Classes, Objects)",
+            "Inheritance and Polymorphism",
+            "Interfaces and Abstract Classes",
+            "Traits and Namespaces",
+            "Exception Handling",
+            "PDO and Database Interaction",
+            "Sessions and Cookies",
+            "Composer and Dependency Management"
+        ],
+        "Advanced": [
+            "Design Patterns (Singleton, Factory, Strategy)",
+            "SOLID Principles",
+            "Unit Testing with PHPUnit",
+            "API Development (REST)",
+            "Security Best Practices (XSS, CSRF, SQL Injection)",
+            "Asynchronous PHP",
+            "Caching Strategies",
+            "Performance Optimization"
+        ]
+    },
+    "Laravel": {
+        "Beginner": [
+            "Laravel Installation and Setup",
+            "Directory Structure",
+            "Routing Basics",
+            "Controllers and Views",
+            "Blade Templating",
+            "Migrations and Seeders",
+            "Eloquent ORM Basics",
+            "Request Validation"
+        ],
+        "Intermediate": [
+            "Middleware",
+            "Authentication and Authorization",
+            "Relationships in Eloquent",
+            "Service Container and Providers",
+            "Events and Listeners",
+            "Mail and Notifications",
+            "File Storage",
+            "API Resources"
+        ],
+        "Advanced": [
+            "Custom Artisan Commands",
+            "Task Scheduling",
+            "Queues and Jobs",
+            "Real-time Events with Broadcasting",
+            "Package Development",
+            "Testing in Laravel",
+            "Deployment Strategies",
+            "Server Management"
+        ]
+    }
+}

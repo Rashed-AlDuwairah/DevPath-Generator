@@ -1,0 +1,149 @@
+{
+    "weeks": [
+        {
+            "number": 1,
+            "tasks": [
+                {
+                    "title": "Introduction to PHP Syntax",
+                    "description": "Learn about Introduction to PHP Syntax",
+                    "done": true,
+                    "estimatedHours": 2
+                }
+            ],
+            "focus": "Introduction to PHP Syntax & more"
+        },
+        {
+            "number": 2,
+            "tasks": [
+                {
+                    "title": "Variables and Data Types",
+                    "description": "Learn about Variables and Data Types",
+                    "done": true,
+                    "estimatedHours": 2
+                }
+            ],
+            "focus": "Variables and Data Types & more"
+        },
+        {
+            "number": 3,
+            "tasks": [
+                {
+                    "title": "Control Structures (if, else, switch)",
+                    "description": "Learn about Control Structures (if, else, switch)",
+                    "done": true,
+                    "estimatedHours": 2
+                }
+            ],
+            "focus": "Control Structures (if, else, switch) & more"
+        },
+        {
+            "number": 4,
+            "tasks": [
+                {
+                    "title": "Loops (for, while, foreach)",
+                    "description": "Learn about Loops (for, while, foreach)",
+                    "done": true,
+                    "estimatedHours": 2
+                }
+            ],
+            "focus": "Loops (for, while, foreach) & more"
+        },
+        {
+            "number": 5,
+            "tasks": [
+                {
+                    "title": "Functions and Scope",
+                    "description": "Learn about Functions and Scope",
+                    "done": true,
+                    "estimatedHours": 2
+                }
+            ],
+            "focus": "Functions and Scope & more"
+        },
+        {
+            "number": 6,
+            "tasks": [
+                {
+                    "title": "Arrays and Array Functions",
+                    "description": "Learn about Arrays and Array Functions",
+                    "done": true,
+                    "estimatedHours": 2
+                }
+            ],
+            "focus": "Arrays and Array Functions & more"
+        },
+        {
+            "number": 7,
+            "tasks": [
+                {
+                    "title": "Forms and GET\/POST",
+                    "description": "Learn about Forms and GET\/POST",
+                    "done": true,
+                    "estimatedHours": 2
+                }
+            ],
+            "focus": "Forms and GET\/POST & more"
+        },
+        {
+            "number": 8,
+            "tasks": [
+                {
+                    "title": "Basic File Handling",
+                    "description": "Learn about Basic File Handling",
+                    "done": true,
+                    "estimatedHours": 2
+                }
+            ],
+            "focus": "Basic File Handling & more"
+        },
+        {
+            "number": 9,
+            "tasks": [
+                {
+                    "title": "Practice & Review",
+                    "description": "Review previous concepts",
+                    "done": true,
+                    "estimatedHours": 6
+                }
+            ],
+            "focus": "Review"
+        },
+        {
+            "number": 10,
+            "tasks": [
+                {
+                    "title": "Practice & Review",
+                    "description": "Review previous concepts",
+                    "done": true,
+                    "estimatedHours": 6
+                }
+            ],
+            "focus": "Review"
+        },
+        {
+            "number": 11,
+            "tasks": [
+                {
+                    "title": "Practice & Review",
+                    "description": "Review previous concepts",
+                    "done": true,
+                    "estimatedHours": 6
+                }
+            ],
+            "focus": "Review"
+        },
+        {
+            "number": 12,
+            "tasks": [
+                {
+                    "title": "Practice & Review",
+                    "description": "Review previous concepts",
+                    "done": true,
+                    "estimatedHours": 6
+                }
+            ],
+            "focus": "Review"
+        }
+    ],
+    "generatedAt": "2025-11-22 10:53:56"
+}
